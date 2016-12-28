@@ -1,2 +1,2 @@
-Valinta1  
+[Sivupolku | Sivpolku] 
 Valinta2
